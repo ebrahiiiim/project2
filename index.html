@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Spoon Restaurant & Cafe - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+<nav>
+  <div class="container">
+    <div class="logo">Cozy Spoon</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="nav-menu">
+      <li><a href="index.html" id="home-link">Home</a></li>
+      <li><a href="reservation.html" id="reservation-link">Reservation</a></li>
+      <li><a href="menu.html" id="menu-link">Menu</a></li>
+      <li><a class="cart-icon" onclick="toggleCart()">
+          🛒 Cart <span class="cart-count" id="cart-count">0</span>
+      </a></li>
+    </ul>
+  </div>
+</nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Cozy Spoon</h1>
+                <p>Experience the finest dining in a warm, welcoming atmosphere</p>
+                <a href="reservation.html" class="btn">Make a Reservation</a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Why Choose Us?</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Fine Dining">
+                        <h3>Fine Dining Experience</h3>
+                        <p>Enjoy our carefully crafted dishes made with the freshest ingredients by our expert chefs.</p>
+                    </div>
+                    <div class="feature">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cozy Atmosphere">
+                        <h3>Cozy Atmosphere</h3>
+                        <p>Relax in our warm and inviting space, perfect for romantic dinners or family gatherings.</p>
+                    </div>
+                    <div class="feature">
+                        <img src="https://images.pexels.com/photos/302896/pexels-photo-302896.jpeg" alt="Fresh Coffee">
+                        <h3>Premium Coffee & Cafe</h3>
+                        <p>Start your day with our specially roasted coffee beans and freshly baked pastries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-total">
+            <div class="total-amount" id="total-amount">$0.00</div>
+            <button class="btn" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Cozy Spoon</h3>
+          <p>
+            At The Cozy Spoon, every meal is crafted with warmth and care,
+            bringing you the comfort of home in every bite.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="#">Support Center</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">feedback</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Connect With Us</h3>
+          <p>📧 COZYY@cozyspoon.com</p>
+          <p>📞 19516</p>
+          <p>📍 MANSOURA - Suez Canal Street</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>©2025 Cozy Spoon Restaurant. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
